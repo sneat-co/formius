@@ -1,0 +1,237 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ServiceCard from "../components/ServiceCard.astro";
+
+const steps = [
+  {
+    icon: "🗂️",
+    title: "Enter once",
+    text: "Build one secure profile — your details, family, addresses and documents — kept in a single place you own.",
+  },
+  {
+    icon: "🧠",
+    title: "FillLess reads the form",
+    text: "AI understands any website's form and maps each field to the right detail in your profile.",
+  },
+  {
+    icon: "✅",
+    title: "Review & fill",
+    text: "See what it will enter, fix anything, then fill — you always approve before anything is submitted.",
+  },
+  {
+    icon: "🔁",
+    title: "Reuse everywhere",
+    text: "It remembers new fields and reuses your profile across every site, app and Sneat product.",
+  },
+];
+
+const why = [
+  { icon: "⏱️", title: "Never type it twice" },
+  { icon: "🧩", title: "Works on any form" },
+  { icon: "🔒", title: "You own your data" },
+  { icon: "✋", title: "You approve every fill" },
+  { icon: "♻️", title: "DRY for Life" },
+  { icon: "🤖", title: "AI that helps, quietly" },
+];
+---
+
+<BaseLayout>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Enter once. <span class="accent">Reuse everywhere.</span></h1>
+      <p class="lede">
+        Stop typing the same details on every website. FillLess keeps one secure,
+        reusable profile and uses AI to fill any form for you — with your approval,
+        every time.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/app">Get started free</a>
+        <a class="btn btn-secondary" href="#how-it-works">See how it works</a>
+      </div>
+
+      <p class="microcopy">🧩 Works on any form · 🔒 Privacy-first · 🆓 Free to start</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how-it-works" class="section">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>One profile, reused on every form</h2>
+      </div>
+      <div class="grid grid-4">
+        {steps.map((s) => (
+          <div class="step">
+            <span class="step-icon" aria-hidden="true">{s.icon}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section soft">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">What you get</p>
+        <h2>Your reusable profile, working everywhere</h2>
+        <p>
+          One source of truth for your information — entered once, reused across
+          the whole web and every Sneat product.
+        </p>
+      </div>
+
+      <div class="grid grid-2 featured">
+        <ServiceCard
+          icon="🧠"
+          title="AI form autofill"
+          examples="The browser extension understands any form — React, Angular, Vue or plain HTML, single or multi-step — maps it to your profile, and fills it for you to review and submit."
+          status="live"
+          href="/app"
+          cta="Get the extension"
+        />
+        <ServiceCard
+          icon="🤖"
+          title="AI agents complete whole flows"
+          examples="Applications, registrations, renewals and onboarding — completed on your behalf with your explicit consent. The reusable profile that powers ReQuoter and more across Sneat."
+          status="soon"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why" class="section">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Why FillLess</p>
+        <h2>DRY for Life — don't repeat yourself</h2>
+      </div>
+      <div class="grid grid-3 why">
+        {why.map((w) => (
+          <div class="why-tile">
+            <span aria-hidden="true">{w.icon}</span>
+            <h3>{w.title}</h3>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy / trust band -->
+  <section class="section soft">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Your information, remembered — and yours</p>
+        <h2>Privacy-first by design</h2>
+      </div>
+      <div class="grid grid-3 why">
+        <div class="why-tile">
+          <h3>🔒 You own your data</h3>
+          <p>Your profile is yours, kept in one secure place. Update it once; reuse it everywhere.</p>
+        </div>
+        <div class="why-tile">
+          <h3>✋ Explicit consent</h3>
+          <p>Nothing is shared or submitted without you. Every fill is reviewed; every grant is revocable.</p>
+        </div>
+        <div class="why-tile">
+          <h3>🤖 AI that helps, quietly</h3>
+          <p>AI maps fields and explains its suggestions — it's the assistant, never the owner of your data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section cta-band">
+    <div class="container text-center">
+      <h2>Fill less. Live more.</h2>
+      <p>Build your profile once — it's free, and it's reused everywhere you go.</p>
+      <a class="btn btn-primary" href="/app">Get started free</a>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    background: linear-gradient(
+      135deg,
+      var(--brand-hero-1) 0%,
+      var(--brand-hero-2) 100%
+    );
+    padding-block: var(--space-5);
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+  }
+  .hero .accent {
+    color: var(--color-accent);
+  }
+  .lede {
+    font-size: 1.15rem;
+    max-width: 52ch;
+    margin-inline: auto;
+    color: var(--brand-ink);
+    opacity: 0.82;
+  }
+  .cta-row {
+    display: flex;
+    gap: var(--space-2);
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: var(--space-3);
+  }
+  .microcopy {
+    margin-top: var(--space-2);
+    margin-bottom: 0;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+
+  .step {
+    text-align: center;
+    padding: var(--space-2);
+  }
+  .step-icon {
+    font-size: 2rem;
+    display: block;
+  }
+  .step h3 {
+    font-size: 1.1rem;
+    margin-top: 0.4rem;
+  }
+
+  .featured {
+    align-items: stretch;
+    max-width: 880px;
+    margin-inline: auto;
+  }
+
+  .why-tile {
+    background: var(--brand-hero-1);
+    border-radius: var(--brand-radius);
+    padding: var(--space-3);
+    text-align: center;
+  }
+  .why-tile span {
+    font-size: 1.6rem;
+  }
+  .why-tile h3 {
+    font-size: 1rem;
+    margin: 0.4rem 0 0;
+  }
+
+  .cta-band {
+    background: var(--brand-soft);
+    text-align: center;
+  }
+  .cta-band .btn {
+    margin-top: var(--space-1);
+  }
+</style>
