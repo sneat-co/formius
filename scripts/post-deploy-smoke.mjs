@@ -3,10 +3,10 @@
 // connect" class of bug (a dev/emulator bundle shipped to prod) before users do.
 //
 // Usage: node scripts/post-deploy-smoke.mjs [url]
-//   url defaults to https://fillless-app.web.app
+//   url defaults to https://formius-app.web.app
 import { chromium } from '@playwright/test';
 
-const url = process.argv[2] || 'https://fillless-app.web.app';
+const url = process.argv[2] || 'https://formius-app.web.app';
 const loginUrl = url.replace(/\/$/, '') + '/login';
 
 const browser = await chromium.launch();

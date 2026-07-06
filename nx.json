@@ -93,9 +93,9 @@
   },
   "release": {
     "projects": [
-      "ext-fillless-contract",
-      "ext-fillless-internal",
-      "ext-fillless-shared"
+      "ext-formius-contract",
+      "ext-formius-internal",
+      "ext-formius-shared"
     ],
     "projectsRelationship": "independent",
     "docker": {
