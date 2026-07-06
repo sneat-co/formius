@@ -1,5 +1,5 @@
 {
-  "name": "@sneat/fillless-frontend",
+  "name": "@sneat/formius-frontend",
   "$schema": "node_modules/nx/schemas/project-schema.json",
   "targets": {
     "local-registry": {

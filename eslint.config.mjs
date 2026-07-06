@@ -21,15 +21,15 @@ export default [
           allow: ['^.*/eslint(\\.base)?\\.config\\.[cm]?[jt]s$'],
           depConstraints: [
             {
-              sourceTag: 'scope:fillless',
-              onlyDependOnLibsWithTags: ['scope:fillless'],
+              sourceTag: 'scope:formius',
+              onlyDependOnLibsWithTags: ['scope:formius'],
             },
             {
               sourceTag: 'type:contract',
               onlyDependOnLibsWithTags: ['type:contract', 'scope:foundation'],
             },
             {
-              // per-extension scope (scope:fillless) is deliberately NOT allowed:
+              // per-extension scope (scope:formius) is deliberately NOT allowed:
               // -internal carries it, so allowing it would defeat the load-bearing
               // `type:shared MUST NOT depend on type:internal` rule. Shared reaches
               // its own contract via type:contract.
@@ -47,7 +47,7 @@ export default [
                 'type:shared',
                 'type:internal',
                 'scope:foundation',
-                'scope:fillless',
+                'scope:formius',
               ],
             },
             {

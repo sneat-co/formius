@@ -5,7 +5,7 @@ import sitemap from "@astrojs/sitemap";
 // https://astro.build/config
 export default defineConfig({
   // Custom domain: no repo-name base path needed.
-  site: "https://fillless.com",
+  site: "https://formius.app",
   output: "static",
   outDir: "./dist",
   integrations: [sitemap()],

@@ -15,14 +15,14 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@sneat/extension-fillless-contract": [
-        "./libs/extensions/fillless/contract/src/index.ts"
+      "@sneat/extension-formius-contract": [
+        "./libs/extensions/formius/contract/src/index.ts"
       ],
-      "@sneat/extension-fillless-shared": [
-        "./libs/extensions/fillless/shared/src/index.ts"
+      "@sneat/extension-formius-shared": [
+        "./libs/extensions/formius/shared/src/index.ts"
       ],
-      "@sneat/extension-fillless-internal": [
-        "./libs/extensions/fillless/internal/src/index.ts"
+      "@sneat/extension-formius-internal": [
+        "./libs/extensions/formius/internal/src/index.ts"
       ]
     }
   },

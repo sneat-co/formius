@@ -13,15 +13,15 @@ interface Props {
 }
 
 const {
-  title = "FillLess — Enter once. Reuse everywhere.",
+  title = "Formius — Enter once. Reuse everywhere.",
   description =
-    "Stop typing the same details on every website. FillLess keeps one secure, reusable personal profile and uses AI to fill any form for you — with your approval, every time. Privacy-first. Part of the Sneat platform.",
+    "Formius is your reusable personal profile — enter your details once and securely reuse them across websites, applications, AI agents and every Sneat product. Autofilling forms is one feature, not the whole product. Privacy-first; you own your data. Part of the Sneat platform.",
   image = "/og.png",
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const imageUrl = new URL(image, Astro.site);
-const siteName = "FillLess";
+const siteName = "Formius";
 ---
 
 <!doctype html>

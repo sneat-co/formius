@@ -9,28 +9,28 @@ const steps = [
     text: "Build one secure profile — your details, family, addresses and documents — kept in a single place you own.",
   },
   {
-    icon: "🧠",
-    title: "FillLess reads the form",
-    text: "AI understands any website's form and maps each field to the right detail in your profile.",
+    icon: "🤝",
+    title: "Grant with permission",
+    text: "Websites, apps, AI agents and other Sneat products request the fields they need — you approve a scoped, revocable grant.",
   },
   {
-    icon: "✅",
-    title: "Review & fill",
-    text: "See what it will enter, fix anything, then fill — you always approve before anything is submitted.",
+    icon: "🧠",
+    title: "Reuse, don't retype",
+    text: "Your trusted values are reused instead of re-entered. On web forms the browser extension previews each value for you to review first.",
   },
   {
     icon: "🔁",
     title: "Reuse everywhere",
-    text: "It remembers new fields and reuses your profile across every site, app and Sneat product.",
+    text: "One profile, reused across every site, app, AI assistant and Sneat product — and it learns new fields as you go.",
   },
 ];
 
 const why = [
-  { icon: "⏱️", title: "Never type it twice" },
-  { icon: "🧩", title: "Works on any form" },
+  { icon: "⏱️", title: "Enter once, reuse everywhere" },
+  { icon: "🧩", title: "Works across web, apps & AI" },
   { icon: "🔒", title: "You own your data" },
-  { icon: "✋", title: "You approve every fill" },
-  { icon: "♻️", title: "DRY for Life" },
+  { icon: "✋", title: "You approve every use" },
+  { icon: "♻️", title: "Reuse, don't repeat" },
   { icon: "🤖", title: "AI that helps, quietly" },
 ];
 ---
@@ -41,9 +41,9 @@ const why = [
     <div class="container">
       <h1>Enter once. <span class="accent">Reuse everywhere.</span></h1>
       <p class="lede">
-        Stop typing the same details on every website. FillLess keeps one secure,
-        reusable profile and uses AI to fill any form for you — with your approval,
-        every time.
+        Formius is your reusable personal profile — enter your details once and
+        securely reuse them across websites, apps, AI agents and every Sneat
+        product. Autofilling forms is just one way to reuse them.
       </p>
 
       <div class="cta-row">
@@ -51,7 +51,7 @@ const why = [
         <a class="btn btn-secondary" href="#how-it-works">See how it works</a>
       </div>
 
-      <p class="microcopy">🧩 Works on any form · 🔒 Privacy-first · 🆓 Free to start</p>
+      <p class="microcopy">🔁 Reuse everywhere · 🔒 Privacy-first · 🆓 Free to start</p>
     </div>
   </section>
 
@@ -60,7 +60,7 @@ const why = [
     <div class="container">
       <div class="text-center section-head">
         <p class="eyebrow">How it works</p>
-        <h2>One profile, reused on every form</h2>
+        <h2>One profile, reused everywhere</h2>
       </div>
       <div class="grid grid-4">
         {steps.map((s) => (
@@ -88,17 +88,17 @@ const why = [
 
       <div class="grid grid-2 featured">
         <ServiceCard
-          icon="🧠"
-          title="AI form autofill"
-          examples="The browser extension understands any form — React, Angular, Vue or plain HTML, single or multi-step — maps it to your profile, and fills it for you to review and submit."
+          icon="🧩"
+          title="Browser extension — one way to reuse"
+          examples="Detects forms, suggests your matching profile, previews values, and fills the fields you choose — React, Angular, Vue or plain HTML, single or multi-step. It learns new fields and saves them back into your profile."
           status="live"
           href="/app"
           cta="Get the extension"
         />
         <ServiceCard
           icon="🤖"
-          title="AI agents complete whole flows"
-          examples="Applications, registrations, renewals and onboarding — completed on your behalf with your explicit consent. The reusable profile that powers ReQuoter and more across Sneat."
+          title="Reused by apps & AI agents"
+          examples="Insurance quotes, tax returns, school applications, travel and more — apps and AI assistants request the fields they need with your permission instead of re-asking. The reusable profile that powers ReQuoter and more across Sneat."
           status="soon"
         />
       </div>
@@ -109,8 +109,8 @@ const why = [
   <section id="why" class="section">
     <div class="container">
       <div class="text-center section-head">
-        <p class="eyebrow">Why FillLess</p>
-        <h2>DRY for Life — don't repeat yourself</h2>
+        <p class="eyebrow">Why Formius</p>
+        <h2>Own your data. Reuse it anywhere.</h2>
       </div>
       <div class="grid grid-3 why">
         {why.map((w) => (
@@ -150,8 +150,8 @@ const why = [
   <!-- Final CTA -->
   <section class="section cta-band">
     <div class="container text-center">
-      <h2>Fill less. Live more.</h2>
-      <p>Build your profile once — it's free, and it's reused everywhere you go.</p>
+      <h2>Enter once. Reuse everywhere.</h2>
+      <p>Build your reusable profile once — it's free, and it's reused everywhere you go.</p>
       <a class="btn btn-primary" href="/app">Get started free</a>
     </div>
   </section>
