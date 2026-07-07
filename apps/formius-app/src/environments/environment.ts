@@ -24,6 +24,10 @@ export const formiusAppEnvironmentConfig: IEnvironmentConfig =
       messagingSenderId: '588648831063',
       measurementId: 'G-TYBDTV738R',
     },
+    // GA4 for formius.app — the app reports to the SAME per-domain property/stream
+    // as the formius.app landing (every hit tagged surface=app). Sends via gtag
+    // through the shared analytics fan-out (see provideSneatAnalytics).
+    googleAnalytics: { measurementId: 'G-WWNF42MH3B' },
     // Full-page redirect sign-in is the robust default for a freshly-deployed
     // domain. BaseAppComponent completes it via getRedirectResult().
     signInMethod: 'redirect',
