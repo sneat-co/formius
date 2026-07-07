@@ -1,0 +1,22 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  // The Angular SPA (composition root) deployed as the SECOND Cloudflare
+  // deployment on the formius.app zone, mounted under /pwa/ per the Sneat
+  // site-hosting-pattern (landing owns `/`, app owns `/pwa/*`; most-specific
+  // route wins over the landing worker's catch-all custom domain).
+  //
+  // Build first with the matching base href:
+  //   pnpm exec nx build formius-app --configuration=production --base-href=/pwa/
+  // then: npx wrangler deploy --config apps/formius-app/wrangler.jsonc
+  "name": "formius-app",
+  "compatibility_date": "2026-06-23",
+  "workers_dev": true,
+  "assets": {
+    "directory": "../../dist/apps/formius-app/browser",
+    // SPA: serve index.html for unknown client-side routes under /pwa/.
+    "not_found_handling": "single-page-application"
+  },
+  // A more-specific route than the landing's `formius.app` custom domain, so
+  // only /pwa/* reaches the app; everything else stays on the landing worker.
+  "routes": [{ "pattern": "formius.app/pwa/*", "zone_name": "formius.app" }]
+}

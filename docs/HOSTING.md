@@ -161,3 +161,19 @@ dashboard (or with a purpose-scoped API token).
 - **One zone, two deployments**, most-specific-route-wins. The landing and app
   are intentionally independent — see the
   [site-hosting-pattern spec](https://github.com/sneat-co/backstage/blob/main/spec/features/site-hosting-pattern/README.md).
+
+### Deploying the app (`apps/formius-app`)
+
+The app is its own Worker deployment, configured in
+[`apps/formius-app/wrangler.jsonc`](../apps/formius-app/wrangler.jsonc) with the
+route `formius.app/pwa/*` (a more-specific route than the landing's catch-all
+custom domain, so only `/pwa/*` reaches the app). Build with the matching base
+href, then deploy:
+
+```sh
+pnpm exec nx build formius-app --configuration=production --base-href=/pwa/
+npx wrangler deploy --config apps/formius-app/wrangler.jsonc
+```
+
+Live at **https://formius.app/pwa/**. The SPA uses `single-page-application`
+not-found handling so client-side routes under `/pwa/` resolve to `index.html`.
