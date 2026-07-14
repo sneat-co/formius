@@ -1,16 +1,16 @@
 import { Route } from '@angular/router';
 import {
-  templateRoutes,
+  formiusRoutes,
   FormiusSpaceMenuComponent,
-} from '@sneat/extension-formius-shared';
+} from '@sneat/extension-formius';
 import { SpaceComponentBaseParams } from '@sneat/space-components';
 
 // Thin, formius-only space shell. It provides SpaceComponentBaseParams (which
 // resolves the active space from the :spaceType/:spaceID route params) to all
-// children, then mounts ONLY the template routes — unlike sneat-app's
-// @sneat/space-pages, which bundles every extension. This keeps template.app
+// children, then mounts only Formius routes — unlike sneat-app's
+// @sneat/space-pages, which bundles every extension. This keeps Formius
 // decoupled while reusing the published @sneat/space-components context wiring.
-export const templateSpaceRoutes: Route[] = [
+export const formiusSpaceRoutes: Route[] = [
   {
     path: '',
     providers: [SpaceComponentBaseParams],
@@ -28,7 +28,7 @@ export const templateSpaceRoutes: Route[] = [
         pathMatch: 'full',
         redirectTo: 'lists',
       },
-      ...templateRoutes,
+      ...formiusRoutes,
     ],
   },
 ];

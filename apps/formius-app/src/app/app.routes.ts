@@ -17,11 +17,11 @@ export const appRoutes: Route[] = [
     data: { authGuardPipe: () => redirectToLoginIfNotSignedIn },
   },
   {
-    // Space-scoped routes host the template pages, mirroring sneat-app's
+    // Space-scoped routes host Formius pages, mirroring sneat-app's
     // space/:spaceType/:spaceID mount point.
     path: 'space/:spaceType/:spaceID',
     loadChildren: () =>
-      import('./space/formius-space.routes').then((m) => m.templateSpaceRoutes),
+      import('./space/formius-space.routes').then((m) => m.formiusSpaceRoutes),
   },
   {
     // sneat-auth-menu-item navigates here on sign-out; mirror sneat-app and

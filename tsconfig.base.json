@@ -15,14 +15,8 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@sneat/extension-formius-contract": [
-        "./libs/extensions/formius/contract/src/index.ts"
-      ],
-      "@sneat/extension-formius-shared": [
-        "./libs/extensions/formius/shared/src/index.ts"
-      ],
-      "@sneat/extension-formius-internal": [
-        "./libs/extensions/formius/internal/src/index.ts"
+      "@sneat/extension-formius": [
+        "./libs/extensions/formius/runtime/src/index.ts"
       ]
     }
   },

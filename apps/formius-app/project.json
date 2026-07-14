@@ -5,8 +5,8 @@
   "prefix": "formius",
   "sourceRoot": "apps/formius-app/src",
   "tags": [
-    "type:app",
-    "scope:formius"
+    "layer:app",
+    "domain:formius"
   ],
   "targets": {
     "build": {

@@ -41,11 +41,13 @@ apps/
   formius-app/        # the Ionic app (composition root)
   formius-app-e2e/    # Playwright e2e
 libs/extensions/formius/
-  contract/            # @sneat/extension-formius-contract  — tokens & DTOs
-  internal/            # @sneat/extension-formius-internal   — service impls + provideFormiusInternal()
-  shared/              # @sneat/extension-formius-shared     — pages/components
+  runtime/             # @sneat/extension-formius — implementation, UI, and provideFormius()
 landings/              # static Astro marketing site (formius.app) — see docs/HOSTING.md
 ```
+
+The public `@sneat/extension-formius-contract` package owns Formius tokens and
+DTOs; this private repository owns the runtime implementation. The app is the
+composition root and calls `provideFormius()` at bootstrap.
 
 ## Develop
 
