@@ -44,7 +44,7 @@
     "@sneat/ui": "0.22.1",
     "@sneat/wizard": "0.22.1",
     "@sneat/wormhole": "^0.0.6",
-    "angularx-qrcode": "^21.0.5",
+    "angularx-qrcode": "^22.0.0",
     "date-fns": "4.4.0",
     "express": "^4.22.2",
     "firebase": "12.16.0",
