@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  frontend:
+    name: frontend lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install pnpm
+        run: npm i -g pnpm
+      - name: Install frontend dependencies
+        run: pnpm install --no-frozen-lockfile
+      - name: Lint app
+        run: pnpm exec nx lint formius-app --skip-nx-cache
