@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   frontend:
-    name: frontend lint
+    name: frontend lint · test · build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -19,8 +19,8 @@ jobs:
         with:
           node-version: 24
       - name: Install pnpm
-        run: npm i -g pnpm
+        run: npm i -g pnpm@11.20.0
       - name: Install frontend dependencies
-        run: pnpm install --no-frozen-lockfile
-      - name: Lint app
-        run: pnpm exec nx lint formius-app --skip-nx-cache
+        run: pnpm install --frozen-lockfile
+      - name: Lint, test and build app and runtime
+        run: pnpm exec nx run-many --targets=lint,test,build --all --skip-nx-cache
