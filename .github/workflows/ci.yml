@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   frontend:
-    name: frontend lint
+    name: frontend lint · test · build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
