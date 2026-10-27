@@ -1,4 +1,6 @@
 overrides:
+  # Angular compiler-cli 22.2.3 imports this API, added in sourcemap-codec 1.6.0.
+  '@jridgewell/sourcemap-codec': 1.6.0
   # The app is zoneless (no zone.js devDependency, no provideZoneChangeDetection
   # anywhere). @angular/core, @ionic/angular, and @analogjs/vitest-angular all
   # still list zone.js as an OPTIONAL peer, and pnpm's default peer-resolution
