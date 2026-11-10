@@ -1,0 +1,6 @@
+# Formius
+
+Formius is a reusable personal profile for reviewing and reusing details across services.
+
+- [Formius](https://formius.app/)
+- [Tech stack](https://formius.app/about/tech-stack/): the public website, app code, and shared Sneat packages.
